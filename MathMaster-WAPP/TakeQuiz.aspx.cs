@@ -85,8 +85,26 @@ namespace MathMaster_WAPP
                 score = 1;
             }
 
-            Session["Score"] = score;
+            
+            using (SqlConnection conn = new SqlConnection(connStr))
+            {
+                string insertQuery = @"INSERT INTO QuizResults
+                          (UserID, QuizID, Score, AttemptDate)
+                          VALUES
+                          (@UserID, @QuizID, @Score, @AttemptDate)";
 
+                SqlCommand cmd = new SqlCommand(insertQuery, conn);
+
+                cmd.Parameters.AddWithValue("@UserID", 1);
+                cmd.Parameters.AddWithValue("@QuizID", 1);
+                cmd.Parameters.AddWithValue("@Score", score);
+                cmd.Parameters.AddWithValue("@AttemptDate", DateTime.Now);
+
+                conn.Open();
+                cmd.ExecuteNonQuery();
+                conn.Close();
+            }
+            Session["Score"] = score;
             Response.Redirect("QuizResult.aspx");
         }
     }
