@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\QuizList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
@@ -46,11 +50,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "tasks.vs.json",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\.vs\\tasks.vs.json",
+              "RelativeDocumentMoniker": ".vs\\tasks.vs.json",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\.vs\\tasks.vs.json",
+              "RelativeToolTip": ".vs\\tasks.vs.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-24T03:07:56.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "QuizResult.aspx.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizResult.aspx.cs",
@@ -62,7 +79,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "TakeQuiz.aspx.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\TakeQuiz.aspx.cs",
@@ -74,7 +91,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "QuizList.aspx.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizList.aspx.cs",
@@ -86,7 +103,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Default.aspx.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\Default.aspx.cs",
@@ -98,7 +115,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Default.aspx",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\Default.aspx",
@@ -110,7 +127,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "QuizResult.aspx",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizResult.aspx",
@@ -122,7 +139,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "TakeQuiz.aspx",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\TakeQuiz.aspx",
@@ -134,12 +151,12 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "QuizList.aspx",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizList.aspx",
-              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx*",
-              "RelativeToolTip": "MathMaster-WAPP\\QuizList.aspx*",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\QuizList.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2026-06-18T13:43:03.72Z",
@@ -147,7 +164,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "QuizList.aspx.designer.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.designer.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizList.aspx.designer.cs",

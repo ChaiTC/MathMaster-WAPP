@@ -9,19 +9,15 @@
 <body>
     <form id="form1" runat="server">
 
-        <h1>Algebra Basics Quiz</h1>
+        <h1>Quiz</h1>
 
         <hr />
 
-        <h3>Question 1</h3>
+        <asp:Label ID="lblQuestion" runat="server" Font-Size="Large"></asp:Label>
 
-        <p>What is 5 + 5 ?</p>
+        <br /><br />
 
         <asp:RadioButtonList ID="rblQuestion1" runat="server">
-            <asp:ListItem>8</asp:ListItem>
-            <asp:ListItem>9</asp:ListItem>
-            <asp:ListItem>10</asp:ListItem>
-            <asp:ListItem>11</asp:ListItem>
         </asp:RadioButtonList>
 
         <br />

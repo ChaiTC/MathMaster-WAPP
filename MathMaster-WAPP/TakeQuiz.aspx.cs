@@ -1,24 +1,86 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web;
-using System.Web.UI;
-using System.Web.UI.WebControls;
+using System.Configuration;
+using System.Data.SqlClient;
 
 namespace MathMaster_WAPP
 {
     public partial class TakeQuiz : System.Web.UI.Page
     {
+        string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
+
         protected void Page_Load(object sender, EventArgs e)
         {
+            if (!IsPostBack)
+            {
+                LoadQuestion();
+            }
+        }
 
+        private void LoadQuestion()
+        {
+            using (SqlConnection conn = new SqlConnection(connStr))
+            {
+                string query = "SELECT TOP 1 * FROM Questions";
+
+                SqlCommand cmd = new SqlCommand(query, conn);
+
+                conn.Open();
+
+                SqlDataReader reader = cmd.ExecuteReader();
+
+                if (reader.Read())
+                {
+                    lblQuestion.Text = reader["QuestionText"].ToString();
+
+                    rblQuestion1.Items.Clear();
+
+                    rblQuestion1.Items.Add(reader["OptionA"].ToString());
+                    rblQuestion1.Items.Add(reader["OptionB"].ToString());
+                    rblQuestion1.Items.Add(reader["OptionC"].ToString());
+                    rblQuestion1.Items.Add(reader["OptionD"].ToString());
+
+                    ViewState["CorrectAnswer"] = reader["CorrectAnswer"].ToString();
+                }
+
+                conn.Close();
+            }
         }
 
         protected void btnSubmit_Click(object sender, EventArgs e)
         {
             int score = 0;
 
-            if (rblQuestion1.SelectedValue == "10")
+            string selectedAnswer = "";
+
+            if (rblQuestion1.SelectedItem != null)
+            {
+                selectedAnswer = rblQuestion1.SelectedItem.Text;
+            }
+
+            string correctLetter = ViewState["CorrectAnswer"].ToString();
+
+            string correctAnswer = "";
+
+            switch (correctLetter)
+            {
+                case "A":
+                    correctAnswer = rblQuestion1.Items[0].Text;
+                    break;
+
+                case "B":
+                    correctAnswer = rblQuestion1.Items[1].Text;
+                    break;
+
+                case "C":
+                    correctAnswer = rblQuestion1.Items[2].Text;
+                    break;
+
+                case "D":
+                    correctAnswer = rblQuestion1.Items[3].Text;
+                    break;
+            }
+
+            if (selectedAnswer == correctAnswer)
             {
                 score = 1;
             }
