@@ -13,6 +13,8 @@
 
         <hr />
 
+        <asp:Label ID="lblQuestionNumber" runat="server" Font-Size="Small"></asp:Label>
+        <br />
         <asp:Label ID="lblQuestion" runat="server" Font-Size="Large"></asp:Label>
 
         <br /><br />
@@ -22,10 +24,11 @@
 
         <br />
 
-        <asp:Button ID="btnSubmit"
-            runat="server"
-            Text="Submit Quiz"
-            OnClick="btnSubmit_Click" />
+        <asp:Button ID="btnPrev" runat="server" Text="Previous" OnClick="btnPrev_Click" />
+        &nbsp;
+        <asp:Button ID="btnNext" runat="server" Text="Next" OnClick="btnNext_Click" />
+        &nbsp;
+        <asp:Button ID="btnSubmit" runat="server" Text="Submit Quiz" OnClick="btnSubmit_Click" />
 
     </form>
 </body>

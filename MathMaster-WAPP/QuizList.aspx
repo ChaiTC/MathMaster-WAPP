@@ -2,36 +2,38 @@
 
 <asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
 
-    <h1>Available Quizzes</h1>
+    <h2>Available Quizzes</h2>
 
-    <br />
+    <asp:GridView ID="gvQuiz"
+        runat="server"
+        AutoGenerateColumns="False"
+        CellPadding="8"
+        GridLines="Both"
+        OnRowCommand="gvQuiz_RowCommand">
 
-    <table border="1" cellpadding="10">
-        <tr>
-            <th>Quiz Name</th>
-            <th>Action</th>
-        </tr>
+        <Columns>
 
-        <tr>
-            <td>Algebra Basics</td>
-            <td>
-                <asp:Button ID="btnQuiz1"
-                    runat="server"
-                    Text="Start Quiz"
-                    OnClick="btnQuiz1_Click" />
-            </td>
-        </tr>
+            <asp:BoundField DataField="QuizID" HeaderText="Quiz ID" />
 
-        <tr>
-            <td>Geometry Fundamentals</td>
-            <td>
-                <asp:Button ID="btnQuiz2"
-                    runat="server"
-                    Text="Start Quiz"
-                    OnClick="btnQuiz2_Click" />
-            </td>
-        </tr>
+            <asp:BoundField DataField="QuizTitle" HeaderText="Quiz Title" />
 
-    </table>
+            <asp:BoundField DataField="Description" HeaderText="Description" />
+
+            <asp:TemplateField HeaderText="Action">
+                <ItemTemplate>
+
+                    <asp:Button
+                        ID="btnStart"
+                        runat="server"
+                        Text="Start Quiz"
+                        CommandName="StartQuiz"
+                        CommandArgument='<%# Eval("QuizID") %>' />
+
+                </ItemTemplate>
+            </asp:TemplateField>
+
+        </Columns>
+
+    </asp:GridView>
 
 </asp:Content>

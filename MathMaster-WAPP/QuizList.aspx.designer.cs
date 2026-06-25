@@ -15,21 +15,12 @@ namespace MathMaster_WAPP
     {
 
         /// <summary>
-        /// btnQuiz1 control.
+        /// gvQuiz control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnQuiz1;
-
-        /// <summary>
-        /// btnQuiz2 control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.Button btnQuiz2;
+        protected global::System.Web.UI.WebControls.GridView gvQuiz;
     }
 }
