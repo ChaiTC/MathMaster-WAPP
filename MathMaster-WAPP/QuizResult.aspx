@@ -1,23 +1,16 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="QuizResult.aspx.cs" Inherits="MathMaster_WAPP.QuizResult" %>
+<%@ Page Title="Quiz Result" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="QuizResult.aspx.cs" Inherits="MathMaster_WAPP.QuizResult" %>
 
-<!DOCTYPE html>
+<asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
 
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head runat="server">
-    <title>Quiz Result</title>
-</head>
-<body>
-    <form id="form1" runat="server">
+    <h1>Quiz Result</h1>
 
-        <h1>Quiz Result</h1>
+    <h2>
+        Your Score:
+        <asp:Label ID="lblScore" runat="server"></asp:Label>
+    </h2>
 
-        <h2>
-            Your Score:
-            <asp:Label ID="lblScore" runat="server"></asp:Label>
-        </h2>
+    <p>Thank you for completing the quiz.</p>
 
-        <p>Thank you for completing the quiz.</p>
+    <asp:HyperLink ID="lnkQuizList" runat="server" CssClass="btn btn-primary" NavigateUrl="~/QuizList.aspx">Back to Quizzes</asp:HyperLink>
 
-    </form>
-</body>
-</html>
+</asp:Content>

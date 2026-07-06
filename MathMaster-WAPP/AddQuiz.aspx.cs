@@ -6,39 +6,46 @@ namespace MathMaster_WAPP
 {
     public partial class AddQuiz : System.Web.UI.Page
     {
-        string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
+        private readonly string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
+
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"]) {
-                Response.Redirect("AdminLogin.aspx");
-                return;
-            }
+            EnsureAdmin();
 
             if (!IsPostBack)
             {
-                if (!string.IsNullOrEmpty(Request.QueryString["id"]))
+                int id;
+                if (int.TryParse(Request.QueryString["id"], out id))
                 {
-                    int id = Convert.ToInt32(Request.QueryString["id"]);
                     LoadQuiz(id);
                 }
+            }
+        }
+
+        private void EnsureAdmin()
+        {
+            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"])
+            {
+                Response.Redirect("AdminLogin.aspx");
             }
         }
 
         private void LoadQuiz(int id)
         {
             using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("SELECT QuizTitle, Description FROM Quiz WHERE QuizID = @QuizID", conn))
             {
-                string q = "SELECT QuizTitle, Description FROM Quiz WHERE QuizID = @QuizID";
-                SqlCommand cmd = new SqlCommand(q, conn);
                 cmd.Parameters.AddWithValue("@QuizID", id);
+
                 conn.Open();
-                var reader = cmd.ExecuteReader();
-                if (reader.Read())
+                using (SqlDataReader reader = cmd.ExecuteReader())
                 {
-                    txtTitle.Text = reader["QuizTitle"].ToString();
-                    txtDesc.Text = reader["Description"].ToString();
+                    if (reader.Read())
+                    {
+                        txtTitle.Text = reader["QuizTitle"].ToString();
+                        txtDesc.Text = reader["Description"].ToString();
+                    }
                 }
-                conn.Close();
             }
         }
 
@@ -50,31 +57,26 @@ namespace MathMaster_WAPP
                 return;
             }
 
+            int id;
+            bool isEdit = int.TryParse(Request.QueryString["id"], out id);
+
             using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand(isEdit
+                ? "UPDATE Quiz SET QuizTitle = @Title, Description = @Description WHERE QuizID = @QuizID"
+                : "INSERT INTO Quiz (QuizTitle, Description) VALUES (@Title, @Description)", conn))
             {
-                if (!string.IsNullOrEmpty(Request.QueryString["id"]))
+                cmd.Parameters.AddWithValue("@Title", txtTitle.Text.Trim());
+                cmd.Parameters.AddWithValue("@Description", txtDesc.Text.Trim());
+
+                if (isEdit)
                 {
-                    int id = Convert.ToInt32(Request.QueryString["id"]);
-                    string upd = "UPDATE Quiz SET QuizTitle = @Title, Description = @Desc WHERE QuizID = @QuizID";
-                    SqlCommand cmd = new SqlCommand(upd, conn);
-                    cmd.Parameters.AddWithValue("@Title", txtTitle.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Desc", txtDesc.Text.Trim());
                     cmd.Parameters.AddWithValue("@QuizID", id);
-                    conn.Open();
-                    cmd.ExecuteNonQuery();
-                    conn.Close();
                 }
-                else
-                {
-                    string ins = "INSERT INTO Quiz (QuizTitle, Description) VALUES (@Title, @Desc)";
-                    SqlCommand cmd = new SqlCommand(ins, conn);
-                    cmd.Parameters.AddWithValue("@Title", txtTitle.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Desc", txtDesc.Text.Trim());
-                    conn.Open();
-                    cmd.ExecuteNonQuery();
-                    conn.Close();
-                }
+
+                conn.Open();
+                cmd.ExecuteNonQuery();
             }
+
             Response.Redirect("ManageQuiz.aspx");
         }
 

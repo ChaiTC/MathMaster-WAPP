@@ -2,31 +2,46 @@ using System;
 using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
+using System.Web.UI.WebControls;
 
 namespace MathMaster_WAPP
 {
     public partial class ManageQuestions : System.Web.UI.Page
     {
-        string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
+        private readonly string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"]) {
-                Response.Redirect("AdminLogin.aspx");
-                return;
-            }
+            EnsureAdmin();
 
-            if (!IsPostBack) LoadQuizzes();
+            if (!IsPostBack)
+            {
+                LoadQuizzes();
+                LoadQuestionsForQuiz();
+            }
+        }
+
+        private void EnsureAdmin()
+        {
+            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"])
+            {
+                Response.Redirect("AdminLogin.aspx");
+            }
         }
 
         private void LoadQuizzes()
         {
             using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("SELECT QuizID, QuizTitle FROM Quiz ORDER BY QuizTitle", conn))
             {
-                string q = "SELECT QuizID, QuizTitle FROM Quiz";
-                SqlDataAdapter da = new SqlDataAdapter(q, conn);
                 DataTable dt = new DataTable();
-                da.Fill(dt);
+
+                conn.Open();
+                using (SqlDataReader reader = cmd.ExecuteReader())
+                {
+                    dt.Load(reader);
+                }
+
                 ddlQuizzes.DataSource = dt;
                 ddlQuizzes.DataTextField = "QuizTitle";
                 ddlQuizzes.DataValueField = "QuizID";
@@ -39,16 +54,31 @@ namespace MathMaster_WAPP
             LoadQuestionsForQuiz();
         }
 
-private void LoadQuestionsForQuiz()
+        private void LoadQuestionsForQuiz()
         {
-            int quizId = Convert.ToInt32(ddlQuizzes.SelectedValue);
-            using (SqlConnection conn = new SqlConnection(connStr))
+            if (ddlQuizzes.Items.Count == 0)
             {
-                string q = "SELECT QuestionID, QuestionText, OptionA, OptionB, OptionC, OptionD, CorrectAnswer FROM Questions WHERE QuizID = @QuizID";
-                SqlDataAdapter da = new SqlDataAdapter(q, conn);
-                da.SelectCommand.Parameters.AddWithValue("@QuizID", quizId);
+                gvQuestions.DataSource = null;
+                gvQuestions.DataBind();
+                lblMsg.Text = "Create a quiz before adding questions.";
+                return;
+            }
+
+            int quizId = Convert.ToInt32(ddlQuizzes.SelectedValue);
+
+            using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("SELECT QuestionID, QuestionText, OptionA, OptionB, OptionC, OptionD, CorrectAnswer FROM Questions WHERE QuizID = @QuizID ORDER BY QuestionID", conn))
+            {
+                cmd.Parameters.AddWithValue("@QuizID", quizId);
+
                 DataTable dt = new DataTable();
-                da.Fill(dt);
+
+                conn.Open();
+                using (SqlDataReader reader = cmd.ExecuteReader())
+                {
+                    dt.Load(reader);
+                }
+
                 gvQuestions.DataSource = dt;
                 gvQuestions.DataBind();
             }
@@ -56,28 +86,42 @@ private void LoadQuestionsForQuiz()
 
         protected void btnAddQ_Click(object sender, EventArgs e)
         {
+            if (ddlQuizzes.Items.Count > 0)
+            {
+                Response.Redirect("AddQuestion.aspx?quizId=" + ddlQuizzes.SelectedValue);
+            }
+
             Response.Redirect("AddQuestion.aspx");
         }
 
-        protected void gvQuestions_RowCommand(object sender, System.Web.UI.WebControls.GridViewCommandEventArgs e)
+        protected void gvQuestions_RowCommand(object sender, GridViewCommandEventArgs e)
         {
-            int id = Convert.ToInt32(e.CommandArgument);
+            int id;
+            if (!int.TryParse(e.CommandArgument.ToString(), out id))
+            {
+                return;
+            }
+
             if (e.CommandName == "EditQuestion")
             {
                 Response.Redirect("AddQuestion.aspx?id=" + id);
             }
             else if (e.CommandName == "DeleteQuestion")
             {
-                using (SqlConnection conn = new SqlConnection(connStr))
-                {
-                    string del = "DELETE FROM Questions WHERE QuestionID = @QID";
-                    SqlCommand cmd = new SqlCommand(del, conn);
-                    cmd.Parameters.AddWithValue("@QID", id);
-                    conn.Open();
-                    cmd.ExecuteNonQuery();
-                    conn.Close();
-                }
+                DeleteQuestion(id);
+                lblMsg.Text = "Question deleted.";
                 LoadQuestionsForQuiz();
+            }
+        }
+
+        private void DeleteQuestion(int questionID)
+        {
+            using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("DELETE FROM Questions WHERE QuestionID = @QuestionID", conn))
+            {
+                cmd.Parameters.AddWithValue("@QuestionID", questionID);
+                conn.Open();
+                cmd.ExecuteNonQuery();
             }
         }
     }

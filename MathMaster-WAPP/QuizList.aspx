@@ -1,39 +1,38 @@
-﻿<%@ Page Title="Quiz List" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="QuizList.aspx.cs" Inherits="MathMaster_WAPP.QuizList" %>
+<%@ Page Title="Quiz List" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="QuizList.aspx.cs" Inherits="MathMaster_WAPP.QuizList" %>
 
 <asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
 
     <h2>Available Quizzes</h2>
 
-    <asp:GridView ID="gvQuiz"
-        runat="server"
-        AutoGenerateColumns="False"
-        CellPadding="8"
-        GridLines="Both"
-        OnRowCommand="gvQuiz_RowCommand">
+    <asp:Repeater ID="rptQuiz" runat="server">
+    <ItemTemplate>
 
-        <Columns>
+        <div class="quiz-card">
 
-            <asp:BoundField DataField="QuizID" HeaderText="Quiz ID" />
+            <div class="quiz-info">
 
-            <asp:BoundField DataField="QuizTitle" HeaderText="Quiz Title" />
+                <h3><%# Eval("QuizTitle") %></h3>
 
-            <asp:BoundField DataField="Description" HeaderText="Description" />
+                <p><%# Eval("Description") %></p>
 
-            <asp:TemplateField HeaderText="Action">
-                <ItemTemplate>
+            </div>
 
-                    <asp:Button
-                        ID="btnStart"
-                        runat="server"
-                        Text="Start Quiz"
-                        CommandName="StartQuiz"
-                        CommandArgument='<%# Eval("QuizID") %>' />
+            <div class="quiz-action">
 
-                </ItemTemplate>
-            </asp:TemplateField>
+                <asp:Button
+                    ID="btnStart"
+                    runat="server"
+                    Text="Start Quiz"
+                    CssClass="start-btn"
+                    CommandName="StartQuiz"
+                    CommandArgument='<%# Eval("QuizID") %>'
+                    OnCommand="btnStart_Command" />
 
-        </Columns>
+            </div>
 
-    </asp:GridView>
+        </div>
+
+    </ItemTemplate>
+</asp:Repeater>
 
 </asp:Content>

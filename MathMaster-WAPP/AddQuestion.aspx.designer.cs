@@ -4,10 +4,10 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace MathMaster_WAPP {
-
-    public partial class AddQuestion {
-
+namespace MathMaster_WAPP
+{
+    public partial class AddQuestion
+    {
         protected global::System.Web.UI.WebControls.Label lblMsg;
 
         protected global::System.Web.UI.WebControls.Label lblQuiz;
@@ -36,7 +36,7 @@ namespace MathMaster_WAPP {
 
         protected global::System.Web.UI.WebControls.Label lblCorrect;
 
-        protected global::System.Web.UI.WebControls.TextBox txtCorrect;
+        protected global::System.Web.UI.WebControls.DropDownList ddlCorrect;
 
         protected global::System.Web.UI.WebControls.Button btnSave;
 

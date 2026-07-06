@@ -4,15 +4,17 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace MathMaster_WAPP {
+namespace MathMaster_WAPP
+{
+    public partial class ManageQuestions
+    {
+        protected global::System.Web.UI.WebControls.Button btnAddQ;
 
-    public partial class ManageQuestions {
+        protected global::System.Web.UI.WebControls.Label lblMsg;
 
         protected global::System.Web.UI.WebControls.Label lblQuiz;
 
         protected global::System.Web.UI.WebControls.DropDownList ddlQuizzes;
-
-        protected global::System.Web.UI.WebControls.Button btnAddQ;
 
         protected global::System.Web.UI.WebControls.GridView gvQuestions;
     }

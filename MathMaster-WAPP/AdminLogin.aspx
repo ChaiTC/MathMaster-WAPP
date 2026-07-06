@@ -1,17 +1,19 @@
-<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="AdminLogin.aspx.cs" Inherits="MathMaster_WAPP.AdminLogin" %>
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head runat="server">
-    <title>Admin Login</title>
-</head>
-<body>
-    <form id="form1" runat="server">
-        <h2>Admin Login</h2>
-        <asp:Label ID="lblMsg" runat="server" ForeColor="Red"></asp:Label>
-        <br />
-        <asp:Label ID="lblPassword" runat="server" Text="Password:"></asp:Label>
-        <asp:TextBox ID="txtPassword" runat="server" TextMode="Password"></asp:TextBox>
-        <asp:Button ID="btnLogin" runat="server" Text="Login" OnClick="btnLogin_Click" />
-    </form>
-</body>
-</html>
+<%@ Page Title="Admin Login" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="AdminLogin.aspx.cs" Inherits="MathMaster_WAPP.AdminLogin" %>
+
+<asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
+
+    <h2>Admin Login</h2>
+    <p class="text-muted">Sign in to manage MathMaster quizzes and questions.</p>
+
+    <div class="mb-3">
+        <asp:Label ID="lblMsg" runat="server" CssClass="text-danger"></asp:Label>
+    </div>
+
+    <div class="mb-3">
+        <asp:Label ID="lblPassword" runat="server" AssociatedControlID="txtPassword" CssClass="form-label" Text="Password"></asp:Label>
+        <asp:TextBox ID="txtPassword" runat="server" CssClass="form-control" TextMode="Password"></asp:TextBox>
+    </div>
+
+    <asp:Button ID="btnLogin" runat="server" CssClass="btn btn-primary" Text="Login" OnClick="btnLogin_Click" />
+
+</asp:Content>

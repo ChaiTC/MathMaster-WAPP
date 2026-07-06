@@ -3,44 +3,84 @@
   "WorkspaceRootPath": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\TakeQuiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\teacherprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\teacherprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\update.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\update.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\QuizList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\takequiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\takequiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\takequiz.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\takequiz.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\QuizList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\adminprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\adminprofile.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\managequestions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\managequestions.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|d:\\apu\\degree\\sem 2\\wapp\\ass\\mathmaster-wapp\\mathmaster-wapp\\managequiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:mathmaster-wapp\\managequiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.vs\\tasks.vs.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\QuizList.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\Default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\Default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\QuizResult.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\QuizResult.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\TakeQuiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\QuizList.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\QuizResult.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\TakeQuiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\QuizResult.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MathMaster-WAPP\\QuizList.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF833607-298B-49BA-B64C-7B5F85169426}|MathMaster-WAPP\\MathMaster-WAPP.csproj|solutionrelative:MathMaster-WAPP\\QuizList.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -55,67 +95,136 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TeacherProfile.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TeacherProfile.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\TeacherProfile.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TeacherProfile.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\TeacherProfile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T15:40:46.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Update.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Update.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\Update.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Update.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\Update.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T15:40:44.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\css\\style.css",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\css\\style.css",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\css\\style.css",
+              "RelativeToolTip": "MathMaster-WAPP\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQGAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-06T15:26:05.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "About.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\About.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\About.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\About.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T14:39:21.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManageQuestions.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\ManageQuestions.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\ManageQuestions.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\ManageQuestions.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\ManageQuestions.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T14:38:37.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManageQuiz.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\ManageQuiz.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\ManageQuiz.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\ManageQuiz.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\ManageQuiz.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T14:38:10.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "TakeQuiz.aspx.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\TakeQuiz.aspx.cs",
               "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx.cs",
               "RelativeToolTip": "MathMaster-WAPP\\TakeQuiz.aspx.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAAwGoAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T14:05:01.017Z",
+              "WhenOpened": "2026-07-06T14:25:12.06Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "QuizList.aspx.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizList.aspx.cs",
               "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.cs",
               "RelativeToolTip": "MathMaster-WAPP\\QuizList.aspx.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwCYAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T13:49:49.351Z"
+              "WhenOpened": "2026-07-06T14:25:12.066Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Default.aspx.cs",
-              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx.cs",
-              "RelativeDocumentMoniker": "MathMaster-WAPP\\Default.aspx.cs",
-              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx.cs",
-              "RelativeToolTip": "MathMaster-WAPP\\Default.aspx.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T13:43:52.302Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Default.aspx",
-              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx",
-              "RelativeDocumentMoniker": "MathMaster-WAPP\\Default.aspx",
-              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx",
-              "RelativeToolTip": "MathMaster-WAPP\\Default.aspx",
+              "DocumentIndex": 2,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Home.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\Home.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Home.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\Home.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-06-18T13:43:46.313Z"
+              "WhenOpened": "2026-07-06T14:39:26.762Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "QuizResult.aspx",
-              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx",
-              "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizResult.aspx",
-              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx",
-              "RelativeToolTip": "MathMaster-WAPP\\QuizResult.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-06-18T13:43:37.122Z"
+              "Title": "TakeQuiz.aspx.designer.cs",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx.designer.cs",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\TakeQuiz.aspx.designer.cs",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx.designer.cs",
+              "RelativeToolTip": "MathMaster-WAPP\\TakeQuiz.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T15:28:20.464Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "QuizList.aspx",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizList.aspx",
@@ -123,23 +232,90 @@
               "RelativeToolTip": "MathMaster-WAPP\\QuizList.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-06-18T13:43:03.72Z"
+              "WhenOpened": "2026-07-06T14:25:12.074Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
+              "Title": "adminProfile.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\adminProfile.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\adminProfile.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\adminProfile.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\adminProfile.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T14:59:54.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Login.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\Login.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Login.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T14:59:59.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\Default.aspx.cs",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx.cs",
+              "RelativeToolTip": "MathMaster-WAPP\\Default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-06T14:25:12.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\Default.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\Default.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T14:25:12.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuizResult.aspx",
+              "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx",
+              "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizResult.aspx",
+              "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx",
+              "RelativeToolTip": "MathMaster-WAPP\\QuizResult.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-07-06T14:25:12.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "TakeQuiz.aspx",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\TakeQuiz.aspx",
               "ToolTip": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\TakeQuiz.aspx",
               "RelativeToolTip": "MathMaster-WAPP\\TakeQuiz.aspx",
-              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-06-18T13:43:24.347Z"
+              "WhenOpened": "2026-07-06T14:25:12.075Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 18,
               "Title": "QuizResult.aspx.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizResult.aspx.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizResult.aspx.cs",
@@ -147,11 +323,12 @@
               "RelativeToolTip": "MathMaster-WAPP\\QuizResult.aspx.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T14:13:03.274Z"
+              "WhenOpened": "2026-07-06T14:25:12.076Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 13,
               "Title": "tasks.vs.json",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\.vs\\tasks.vs.json",
               "RelativeDocumentMoniker": ".vs\\tasks.vs.json",
@@ -159,11 +336,12 @@
               "RelativeToolTip": ".vs\\tasks.vs.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-24T03:07:56.606Z"
+              "WhenOpened": "2026-06-24T03:07:56.606Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 19,
               "Title": "QuizList.aspx.designer.cs",
               "DocumentMoniker": "D:\\APU\\Degree\\Sem 2\\WAPP\\Ass\\MathMaster-WAPP\\MathMaster-WAPP\\QuizList.aspx.designer.cs",
               "RelativeDocumentMoniker": "MathMaster-WAPP\\QuizList.aspx.designer.cs",
@@ -171,7 +349,8 @@
               "RelativeToolTip": "MathMaster-WAPP\\QuizList.aspx.designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T13:49:58.46Z"
+              "WhenOpened": "2026-07-06T14:25:12.091Z",
+              "EditorCaption": ""
             }
           ]
         }

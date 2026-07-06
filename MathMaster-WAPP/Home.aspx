@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Home.aspx.cs" Inherits="Assignment.Home" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Home.aspx.cs" Inherits="Assignment.Home" %>
 
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
@@ -7,10 +7,10 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Home</title>
+    <title>MathMaster Home</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/style.css?v=20260706-readable" />
 </head>
 
 <body>
@@ -19,10 +19,10 @@
 <header class="header">
    <section class="flex">
 
-      <a href="Home.aspx" class="logo">Educa.</a>
+      <a href="Home.aspx" class="logo">MathMaster.</a>
 
       <div class="search-form">
-         <asp:TextBox ID="txtSearch" runat="server" placeholder="search courses..." MaxLength="100"></asp:TextBox>
+         <asp:TextBox ID="txtSearch" runat="server" placeholder="search maths quizzes..." MaxLength="100"></asp:TextBox>
          <asp:Button ID="btnSearch" runat="server" CssClass="fas fa-search" Text="" OnClick="btnSearch_Click" />
       </div>
 
@@ -35,13 +35,13 @@
 
       <div class="profile">
          <img src="images/pic-1.jpg" class="image" alt="" />
-         <h3 class="name">Student Name</h3>
+         <h3 class="name">MathMaster</h3>
          <p class="role">student</p>
-         <a href="Profile.aspx" class="btn">view profile</a>
+         <a href="QuizList.aspx" class="btn">start quiz</a>
 
          <div class="flex-btn">
             <a href="Login.aspx" class="option-btn">login</a>
-            <a href="Register.aspx" class="option-btn">register</a>
+            <a href="AdminLogin.aspx" class="option-btn">admin</a>
          </div>
       </div>
 
@@ -56,16 +56,16 @@
 
    <div class="profile">
       <img src="images/pic-1.jpg" class="image" alt="" />
-      <h3 class="name">Student Name</h3>
-      <p class="role">student</p>
-      <a href="Profile.aspx" class="btn">view profile</a>
+      <h3 class="name">MathMaster</h3>
+      <p class="role">maths practice</p>
+      <a href="QuizList.aspx" class="btn">start quiz</a>
    </div>
 
    <nav class="navbar">
       <a href="Home.aspx"><i class="fas fa-home"></i><span>home</span></a>
+      <a href="QuizList.aspx"><i class="fas fa-square-root-variable"></i><span>quizzes</span></a>
+      <a href="AdminLogin.aspx"><i class="fas fa-user-shield"></i><span>admin</span></a>
       <a href="About.aspx"><i class="fas fa-question"></i><span>about</span></a>
-      <a href="Courses.aspx"><i class="fas fa-graduation-cap"></i><span>courses</span></a>
-      <a href="Teachers.aspx"><i class="fas fa-chalkboard-user"></i><span>teachers</span></a>
       <a href="Contact.aspx"><i class="fas fa-headset"></i><span>contact us</span></a>
    </nav>
 
@@ -78,49 +78,32 @@
    <div class="box-container">
 
       <div class="box">
-         <h3 class="title">likes and comments</h3>
-         <p class="likes">total likes : <span>25</span></p>
-         <a href="#" class="inline-btn">view likes</a>
+         <h3 class="title">student practice</h3>
+         <p class="likes">available maths quizzes : <span>start now</span></p>
+         <a href="QuizList.aspx" class="inline-btn">view quizzes</a>
 
-         <p class="likes">total comments : <span>12</span></p>
-         <a href="#" class="inline-btn">view comments</a>
-
-         <p class="likes">saved playlists : <span>4</span></p>
-         <a href="#" class="inline-btn">view playlists</a>
+         <p class="likes">instant score : <span>after submit</span></p>
+         <a href="QuizList.aspx" class="inline-btn">take quiz</a>
       </div>
 
       <div class="box">
-         <h3 class="title">top categories</h3>
+         <h3 class="title">maths topics</h3>
          <div class="flex">
-            <a href="#"><i class="fas fa-code"></i><span>development</span></a>
-            <a href="#"><i class="fas fa-chart-simple"></i><span>business</span></a>
-            <a href="#"><i class="fas fa-pen"></i><span>design</span></a>
-            <a href="#"><i class="fas fa-chart-line"></i><span>marketing</span></a>
-            <a href="#"><i class="fas fa-music"></i><span>music</span></a>
-            <a href="#"><i class="fas fa-camera"></i><span>photography</span></a>
-            <a href="#"><i class="fas fa-cog"></i><span>software</span></a>
-            <a href="#"><i class="fas fa-vial"></i><span>science</span></a>
+            <a href="QuizList.aspx"><i class="fas fa-calculator"></i><span>algebra</span></a>
+            <a href="QuizList.aspx"><i class="fas fa-square-root-variable"></i><span>equations</span></a>
+            <a href="QuizList.aspx"><i class="fas fa-chart-line"></i><span>graphs</span></a>
+            <a href="QuizList.aspx"><i class="fas fa-divide"></i><span>fractions</span></a>
+            <a href="QuizList.aspx"><i class="fas fa-percent"></i><span>percentage</span></a>
+            <a href="QuizList.aspx"><i class="fas fa-shapes"></i><span>geometry</span></a>
          </div>
       </div>
 
       <div class="box">
-         <h3 class="title">popular topics</h3>
-         <div class="flex">
-            <a href="#"><i class="fab fa-html5"></i><span>HTML</span></a>
-            <a href="#"><i class="fab fa-css3"></i><span>CSS</span></a>
-            <a href="#"><i class="fab fa-js"></i><span>javascript</span></a>
-            <a href="#"><i class="fab fa-react"></i><span>react</span></a>
-            <a href="#"><i class="fab fa-php"></i><span>PHP</span></a>
-            <a href="#"><i class="fab fa-bootstrap"></i><span>bootstrap</span></a>
-         </div>
-      </div>
-
-      <div class="box">
-         <h3 class="title">become a tutor</h3>
+         <h3 class="title">admin tools</h3>
          <p class="tutor">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perspiciatis, nam?
+            Admins can add quizzes, update questions, and keep maths content accurate.
          </p>
-         <a href="Teachers.aspx" class="inline-btn">get started</a>
+         <a href="AdminLogin.aspx" class="inline-btn">admin login</a>
       </div>
 
    </div>
@@ -129,7 +112,7 @@
 
 <section class="courses">
 
-   <h1 class="heading">our courses</h1>
+   <h1 class="heading">maths quiz module</h1>
 
    <div class="box-container">
 
@@ -137,120 +120,62 @@
          <div class="tutor">
             <img src="images/pic-2.jpg" alt="" />
             <div class="info">
-               <h3>john deo</h3>
-               <span>21-10-2022</span>
+               <h3>MathMaster</h3>
+               <span>quiz practice</span>
             </div>
          </div>
 
          <div class="thumb">
-            <img src="images/thumb-1.png" alt="" />
-            <span>10 videos</span>
+            <img src="images/thumb-7.png" alt="" />
+            <span>multiple choice</span>
          </div>
 
-         <h3 class="title">complete HTML tutorial</h3>
-         <a href="Playlist.aspx" class="inline-btn">view playlist</a>
+         <h3 class="title">available maths quizzes</h3>
+         <a href="QuizList.aspx" class="inline-btn">start quiz</a>
       </div>
 
       <div class="box">
          <div class="tutor">
             <img src="images/pic-3.jpg" alt="" />
             <div class="info">
-               <h3>john deo</h3>
-               <span>21-10-2022</span>
+               <h3>MathMaster</h3>
+               <span>admin area</span>
             </div>
          </div>
 
          <div class="thumb">
-            <img src="images/thumb-2.png" alt="" />
-            <span>10 videos</span>
+            <img src="images/thumb-8.png" alt="" />
+            <span>quiz content</span>
          </div>
 
-         <h3 class="title">complete CSS tutorial</h3>
-         <a href="Playlist.aspx" class="inline-btn">view playlist</a>
+         <h3 class="title">manage quizzes</h3>
+         <a href="AdminLogin.aspx" class="inline-btn">open admin</a>
       </div>
 
       <div class="box">
          <div class="tutor">
             <img src="images/pic-4.jpg" alt="" />
             <div class="info">
-               <h3>john deo</h3>
-               <span>21-10-2022</span>
+               <h3>MathMaster</h3>
+               <span>results</span>
             </div>
          </div>
 
          <div class="thumb">
-            <img src="images/thumb-3.png" alt="" />
-            <span>10 videos</span>
+            <img src="images/thumb-9.png" alt="" />
+            <span>saved score</span>
          </div>
 
-         <h3 class="title">complete JS tutorial</h3>
-         <a href="Playlist.aspx" class="inline-btn">view playlist</a>
+         <h3 class="title">quiz results</h3>
+         <a href="QuizList.aspx" class="inline-btn">try now</a>
       </div>
 
-      <div class="box">
-         <div class="tutor">
-            <img src="images/pic-5.jpg" alt="" />
-            <div class="info">
-               <h3>john deo</h3>
-               <span>21-10-2022</span>
-            </div>
-         </div>
-
-         <div class="thumb">
-            <img src="images/thumb-4.png" alt="" />
-            <span>10 videos</span>
-         </div>
-
-         <h3 class="title">complete Bootstrap tutorial</h3>
-         <a href="Playlist.aspx" class="inline-btn">view playlist</a>
-      </div>
-
-      <div class="box">
-         <div class="tutor">
-            <img src="images/pic-6.jpg" alt="" />
-            <div class="info">
-               <h3>john deo</h3>
-               <span>21-10-2022</span>
-            </div>
-         </div>
-
-         <div class="thumb">
-            <img src="images/thumb-5.png" alt="" />
-            <span>10 videos</span>
-         </div>
-
-         <h3 class="title">complete JQuery tutorial</h3>
-         <a href="Playlist.aspx" class="inline-btn">view playlist</a>
-      </div>
-
-      <div class="box">
-         <div class="tutor">
-            <img src="images/pic-7.jpg" alt="" />
-            <div class="info">
-               <h3>john deo</h3>
-               <span>21-10-2022</span>
-            </div>
-         </div>
-
-         <div class="thumb">
-            <img src="images/thumb-6.png" alt="" />
-            <span>10 videos</span>
-         </div>
-
-         <h3 class="title">complete SASS tutorial</h3>
-         <a href="Playlist.aspx" class="inline-btn">view playlist</a>
-      </div>
-
-   </div>
-
-   <div class="more-btn">
-      <a href="Courses.aspx" class="inline-option-btn">view all courses</a>
    </div>
 
 </section>
 
 <footer class="footer">
-   &copy; copyright @ 2026 by <span>Educa Learning System</span> | all rights reserved!
+   &copy; copyright @ 2026 by <span>MathMaster</span> | all rights reserved!
 </footer>
 
 </form>

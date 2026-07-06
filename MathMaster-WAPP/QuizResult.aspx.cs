@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 namespace MathMaster_WAPP
 {
@@ -9,6 +9,10 @@ namespace MathMaster_WAPP
             if (Session["Score"] != null && Session["TotalQuestions"] != null)
             {
                 lblScore.Text = Session["Score"].ToString() + " / " + Session["TotalQuestions"].ToString();
+            }
+            else
+            {
+                Response.Redirect("QuizList.aspx");
             }
         }
     }

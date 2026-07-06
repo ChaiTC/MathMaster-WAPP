@@ -16,7 +16,7 @@ namespace Assignment
 
         protected void btnSearch_Click(object sender, EventArgs e)
         {
-            Response.Redirect("Search.aspx?keyword=" + txtSearch.Text);
+            Response.Redirect("QuizList.aspx");
         }
     }
 }

@@ -1,35 +1,29 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="TakeQuiz.aspx.cs" Inherits="MathMaster_WAPP.TakeQuiz" %>
+<%@ Page Title="Take Quiz" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="TakeQuiz.aspx.cs" Inherits="MathMaster_WAPP.TakeQuiz" %>
 
-<!DOCTYPE html>
+<asp:Content ID="BodyContent" ContentPlaceHolderID="MainContent" runat="server">
 
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head runat="server">
-    <title>Take Quiz</title>
-</head>
-<body>
-    <form id="form1" runat="server">
+    <h1>Quiz</h1>
 
-        <h1>Quiz</h1>
+    <hr />
 
-        <hr />
+    <asp:Label ID="lblMessage" runat="server" CssClass="text-danger"></asp:Label>
+    <br />
 
-        <asp:Label ID="lblQuestionNumber" runat="server" Font-Size="Small"></asp:Label>
-        <br />
-        <asp:Label ID="lblQuestion" runat="server" Font-Size="Large"></asp:Label>
+    <asp:Label ID="lblQuestionNumber" runat="server" Font-Size="Small"></asp:Label>
+    <br />
+    <asp:Label ID="lblQuestion" runat="server" Font-Size="Large"></asp:Label>
 
-        <br /><br />
+    <br /><br />
 
-        <asp:RadioButtonList ID="rblQuestion1" runat="server">
-        </asp:RadioButtonList>
+    <asp:RadioButtonList ID="rblQuestion1" runat="server">
+    </asp:RadioButtonList>
 
-        <br />
+    <br />
 
-        <asp:Button ID="btnPrev" runat="server" Text="Previous" OnClick="btnPrev_Click" />
-        &nbsp;
-        <asp:Button ID="btnNext" runat="server" Text="Next" OnClick="btnNext_Click" />
-        &nbsp;
-        <asp:Button ID="btnSubmit" runat="server" Text="Submit Quiz" OnClick="btnSubmit_Click" />
+    <asp:Button ID="btnPrev" runat="server" CssClass="btn btn-secondary" Text="Previous" OnClick="btnPrev_Click" />
+    &nbsp;
+    <asp:Button ID="btnNext" runat="server" CssClass="btn btn-primary" Text="Next" OnClick="btnNext_Click" />
+    &nbsp;
+    <asp:Button ID="btnSubmit" runat="server" CssClass="btn btn-success" Text="Submit Quiz" OnClick="btnSubmit_Click" />
 
-    </form>
-</body>
-</html>
+</asp:Content>

@@ -50,16 +50,6 @@ D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\roslyn\vbc.exe.
 D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\roslyn\vbc.rsp
 D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\roslyn\VBCSCompiler.exe
 D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\roslyn\VBCSCompiler.exe.config
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Antlr3.Runtime.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Microsoft.AspNet.FriendlyUrls.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Microsoft.ScriptManager.MSAjax.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Microsoft.ScriptManager.WebForms.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Microsoft.Web.Infrastructure.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Newtonsoft.Json.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\System.Web.Optimization.dll
-D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\WebGrease.dll
 D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\System.Web.Optimization.xml
 D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Newtonsoft.Json.xml
 D:\APU\Degree\Sem 2\WAPP\Ass\MathMaster-WAPP\MathMaster-WAPP\bin\Antlr3.Runtime.pdb

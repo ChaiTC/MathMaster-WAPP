@@ -7,34 +7,53 @@ namespace MathMaster_WAPP
 {
     public partial class AddQuestion : System.Web.UI.Page
     {
-        string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
+        private readonly string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"]) {
-                Response.Redirect("AdminLogin.aspx");
-                return;
-            }
+            EnsureAdmin();
 
             if (!IsPostBack)
             {
                 LoadQuizzes();
-                if (!string.IsNullOrEmpty(Request.QueryString["id"]))
+
+                int questionId;
+                if (int.TryParse(Request.QueryString["id"], out questionId))
                 {
-                    int id = Convert.ToInt32(Request.QueryString["id"]);
-                    LoadQuestion(id);
+                    LoadQuestion(questionId);
                 }
+                else
+                {
+                    int quizId;
+                    if (int.TryParse(Request.QueryString["quizId"], out quizId) && ddlQuizSelect.Items.FindByValue(quizId.ToString()) != null)
+                    {
+                        ddlQuizSelect.SelectedValue = quizId.ToString();
+                    }
+                }
+            }
+        }
+
+        private void EnsureAdmin()
+        {
+            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"])
+            {
+                Response.Redirect("AdminLogin.aspx");
             }
         }
 
         private void LoadQuizzes()
         {
             using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("SELECT QuizID, QuizTitle FROM Quiz ORDER BY QuizTitle", conn))
             {
-                string q = "SELECT QuizID, QuizTitle FROM Quiz";
-                SqlDataAdapter da = new SqlDataAdapter(q, conn);
                 DataTable dt = new DataTable();
-                da.Fill(dt);
+
+                conn.Open();
+                using (SqlDataReader reader = cmd.ExecuteReader())
+                {
+                    dt.Load(reader);
+                }
+
                 ddlQuizSelect.DataSource = dt;
                 ddlQuizSelect.DataTextField = "QuizTitle";
                 ddlQuizSelect.DataValueField = "QuizID";
@@ -45,70 +64,71 @@ namespace MathMaster_WAPP
         private void LoadQuestion(int id)
         {
             using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("SELECT QuizID, QuestionText, OptionA, OptionB, OptionC, OptionD, CorrectAnswer FROM Questions WHERE QuestionID = @QuestionID", conn))
             {
-                string q = "SELECT QuizID, QuestionText, OptionA, OptionB, OptionC, OptionD, CorrectAnswer FROM Questions WHERE QuestionID = @QID";
-                SqlCommand cmd = new SqlCommand(q, conn);
-                cmd.Parameters.AddWithValue("@QID", id);
+                cmd.Parameters.AddWithValue("@QuestionID", id);
+
                 conn.Open();
-                var reader = cmd.ExecuteReader();
-                if (reader.Read())
+                using (SqlDataReader reader = cmd.ExecuteReader())
                 {
-                    ddlQuizSelect.SelectedValue = reader["QuizID"].ToString();
-                    txtQuestion.Text = reader["QuestionText"].ToString();
-                    txtA.Text = reader["OptionA"].ToString();
-                    txtB.Text = reader["OptionB"].ToString();
-                    txtC.Text = reader["OptionC"].ToString();
-                    txtD.Text = reader["OptionD"].ToString();
-                    txtCorrect.Text = reader["CorrectAnswer"].ToString();
+                    if (reader.Read())
+                    {
+                        ddlQuizSelect.SelectedValue = reader["QuizID"].ToString();
+                        txtQuestion.Text = reader["QuestionText"].ToString();
+                        txtA.Text = reader["OptionA"].ToString();
+                        txtB.Text = reader["OptionB"].ToString();
+                        txtC.Text = reader["OptionC"].ToString();
+                        txtD.Text = reader["OptionD"].ToString();
+                        ddlCorrect.SelectedValue = reader["CorrectAnswer"].ToString().Trim().ToUpperInvariant();
+                    }
                 }
-                conn.Close();
             }
         }
 
         protected void btnSave_Click(object sender, EventArgs e)
         {
-            if (string.IsNullOrWhiteSpace(txtQuestion.Text))
+            if (ddlQuizSelect.Items.Count == 0)
             {
-                lblMsg.Text = "Question text required.";
+                lblMsg.Text = "Create a quiz before adding questions.";
                 return;
             }
 
-            int quizId = Convert.ToInt32(ddlQuizSelect.SelectedValue);
-            using (SqlConnection conn = new SqlConnection(connStr))
+            if (string.IsNullOrWhiteSpace(txtQuestion.Text) ||
+                string.IsNullOrWhiteSpace(txtA.Text) ||
+                string.IsNullOrWhiteSpace(txtB.Text) ||
+                string.IsNullOrWhiteSpace(txtC.Text) ||
+                string.IsNullOrWhiteSpace(txtD.Text))
             {
-                if (!string.IsNullOrEmpty(Request.QueryString["id"]))
-                {
-                    int id = Convert.ToInt32(Request.QueryString["id"]);
-                    string upd = "UPDATE Questions SET QuizID=@QuizID, QuestionText=@Q, OptionA=@A, OptionB=@B, OptionC=@C, OptionD=@D, CorrectAnswer=@Corr WHERE QuestionID=@QID";
-                    SqlCommand cmd = new SqlCommand(upd, conn);
-                    cmd.Parameters.AddWithValue("@QuizID", quizId);
-                    cmd.Parameters.AddWithValue("@Q", txtQuestion.Text.Trim());
-                    cmd.Parameters.AddWithValue("@A", txtA.Text.Trim());
-                    cmd.Parameters.AddWithValue("@B", txtB.Text.Trim());
-                    cmd.Parameters.AddWithValue("@C", txtC.Text.Trim());
-                    cmd.Parameters.AddWithValue("@D", txtD.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Corr", txtCorrect.Text.Trim());
-                    cmd.Parameters.AddWithValue("@QID", id);
-                    conn.Open();
-                    cmd.ExecuteNonQuery();
-                    conn.Close();
-                }
-                else
-                {
-                    string ins = "INSERT INTO Questions (QuizID, QuestionText, OptionA, OptionB, OptionC, OptionD, CorrectAnswer) VALUES (@QuizID, @Q, @A, @B, @C, @D, @Corr)";
-                    SqlCommand cmd = new SqlCommand(ins, conn);
-                    cmd.Parameters.AddWithValue("@QuizID", quizId);
-                    cmd.Parameters.AddWithValue("@Q", txtQuestion.Text.Trim());
-                    cmd.Parameters.AddWithValue("@A", txtA.Text.Trim());
-                    cmd.Parameters.AddWithValue("@B", txtB.Text.Trim());
-                    cmd.Parameters.AddWithValue("@C", txtC.Text.Trim());
-                    cmd.Parameters.AddWithValue("@D", txtD.Text.Trim());
-                    cmd.Parameters.AddWithValue("@Corr", txtCorrect.Text.Trim());
-                    conn.Open();
-                    cmd.ExecuteNonQuery();
-                    conn.Close();
-                }
+                lblMsg.Text = "Question and all four options are required.";
+                return;
             }
+
+            int questionId;
+            bool isEdit = int.TryParse(Request.QueryString["id"], out questionId);
+            int quizId = Convert.ToInt32(ddlQuizSelect.SelectedValue);
+
+            using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand(isEdit
+                ? "UPDATE Questions SET QuizID = @QuizID, QuestionText = @QuestionText, OptionA = @OptionA, OptionB = @OptionB, OptionC = @OptionC, OptionD = @OptionD, CorrectAnswer = @CorrectAnswer WHERE QuestionID = @QuestionID"
+                : "INSERT INTO Questions (QuizID, QuestionText, OptionA, OptionB, OptionC, OptionD, CorrectAnswer) VALUES (@QuizID, @QuestionText, @OptionA, @OptionB, @OptionC, @OptionD, @CorrectAnswer)", conn))
+            {
+                cmd.Parameters.AddWithValue("@QuizID", quizId);
+                cmd.Parameters.AddWithValue("@QuestionText", txtQuestion.Text.Trim());
+                cmd.Parameters.AddWithValue("@OptionA", txtA.Text.Trim());
+                cmd.Parameters.AddWithValue("@OptionB", txtB.Text.Trim());
+                cmd.Parameters.AddWithValue("@OptionC", txtC.Text.Trim());
+                cmd.Parameters.AddWithValue("@OptionD", txtD.Text.Trim());
+                cmd.Parameters.AddWithValue("@CorrectAnswer", ddlCorrect.SelectedValue);
+
+                if (isEdit)
+                {
+                    cmd.Parameters.AddWithValue("@QuestionID", questionId);
+                }
+
+                conn.Open();
+                cmd.ExecuteNonQuery();
+            }
+
             Response.Redirect("ManageQuestions.aspx");
         }
 

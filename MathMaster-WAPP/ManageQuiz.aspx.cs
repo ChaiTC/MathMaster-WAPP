@@ -2,31 +2,45 @@ using System;
 using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
+using System.Web.UI.WebControls;
 
 namespace MathMaster_WAPP
 {
     public partial class ManageQuiz : System.Web.UI.Page
     {
-        string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
+        private readonly string connStr = ConfigurationManager.ConnectionStrings["MathMasterDB"].ConnectionString;
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"]) {
-                Response.Redirect("AdminLogin.aspx");
-                return;
-            }
+            EnsureAdmin();
 
-            if (!IsPostBack) LoadQuizzes();
+            if (!IsPostBack)
+            {
+                LoadQuizzes();
+            }
+        }
+
+        private void EnsureAdmin()
+        {
+            if (Session["IsAdmin"] == null || !(Session["IsAdmin"] is bool) || !(bool)Session["IsAdmin"])
+            {
+                Response.Redirect("AdminLogin.aspx");
+            }
         }
 
         private void LoadQuizzes()
         {
             using (SqlConnection conn = new SqlConnection(connStr))
+            using (SqlCommand cmd = new SqlCommand("SELECT QuizID, QuizTitle, Description FROM Quiz ORDER BY QuizID", conn))
             {
-                string query = "SELECT QuizID, QuizTitle, Description FROM Quiz";
-                SqlDataAdapter da = new SqlDataAdapter(query, conn);
                 DataTable dt = new DataTable();
-                da.Fill(dt);
+
+                conn.Open();
+                using (SqlDataReader reader = cmd.ExecuteReader())
+                {
+                    dt.Load(reader);
+                }
+
                 gvQuiz.DataSource = dt;
                 gvQuiz.DataBind();
             }
@@ -37,25 +51,49 @@ namespace MathMaster_WAPP
             Response.Redirect("AddQuiz.aspx");
         }
 
-        protected void gvQuiz_RowCommand(object sender, System.Web.UI.WebControls.GridViewCommandEventArgs e)
+        protected void gvQuiz_RowCommand(object sender, GridViewCommandEventArgs e)
         {
-            int id = Convert.ToInt32(e.CommandArgument);
+            int id;
+            if (!int.TryParse(e.CommandArgument.ToString(), out id))
+            {
+                return;
+            }
+
             if (e.CommandName == "EditQuiz")
             {
                 Response.Redirect("AddQuiz.aspx?id=" + id);
             }
             else if (e.CommandName == "DeleteQuiz")
             {
-                using (SqlConnection conn = new SqlConnection(connStr))
-                {
-                    string deleteQ = "DELETE FROM Quiz WHERE QuizID = @QuizID";
-                    SqlCommand cmd = new SqlCommand(deleteQ, conn);
-                    cmd.Parameters.AddWithValue("@QuizID", id);
-                    conn.Open();
-                    cmd.ExecuteNonQuery();
-                    conn.Close();
-                }
+                DeleteQuiz(id);
+                lblMsg.Text = "Quiz deleted.";
                 LoadQuizzes();
+            }
+        }
+
+        private void DeleteQuiz(int quizID)
+        {
+            using (SqlConnection conn = new SqlConnection(connStr))
+            {
+                conn.Open();
+
+                using (SqlCommand deleteResults = new SqlCommand("DELETE FROM QuizResults WHERE QuizID = @QuizID", conn))
+                {
+                    deleteResults.Parameters.AddWithValue("@QuizID", quizID);
+                    deleteResults.ExecuteNonQuery();
+                }
+
+                using (SqlCommand deleteQuestions = new SqlCommand("DELETE FROM Questions WHERE QuizID = @QuizID", conn))
+                {
+                    deleteQuestions.Parameters.AddWithValue("@QuizID", quizID);
+                    deleteQuestions.ExecuteNonQuery();
+                }
+
+                using (SqlCommand deleteQuiz = new SqlCommand("DELETE FROM Quiz WHERE QuizID = @QuizID", conn))
+                {
+                    deleteQuiz.Parameters.AddWithValue("@QuizID", quizID);
+                    deleteQuiz.ExecuteNonQuery();
+                }
             }
         }
     }

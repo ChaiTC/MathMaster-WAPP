@@ -1,24 +1,103 @@
-<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Login.aspx.cs" Inherits="MathMaster_WAPP.Login" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Login.aspx.cs" Inherits="Assignment.Login" %>
 
 <!DOCTYPE html>
-
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Login</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css?v=20260706-readable" />
 </head>
+
 <body>
-    <form id="form1" runat="server">
-        <h2>Login / Test User</h2>
+<form id="form1" runat="server">
 
-        <asp:Label ID="lblMessage" runat="server" ForeColor="Red"></asp:Label>
-        <br />
+<header class="header">
+   <section class="flex">
 
-        <asp:Label ID="lblUserId" runat="server" Text="Enter User ID:"></asp:Label>
-        <asp:TextBox ID="txtUserId" runat="server"></asp:TextBox>
-        <asp:Button ID="btnLogin" runat="server" Text="Login" OnClick="btnLogin_Click" />
-        <br /><br />
-        <asp:Button ID="btnTestUser" runat="server" Text="Continue as Test User" OnClick="btnTestUser_Click" />
+      <a href="Home.aspx" class="logo">MathMaster.</a>
 
-    </form>
+      <div class="search-form">
+         <asp:TextBox ID="txtSearch" runat="server" placeholder="search maths quizzes..." MaxLength="100"></asp:TextBox>
+         <asp:Button ID="btnSearch" runat="server" CssClass="fas fa-search" Text="" OnClick="btnSearch_Click" />
+      </div>
+
+      <div class="icons">
+         <div id="menu-btn" class="fas fa-bars"></div>
+         <div id="search-btn" class="fas fa-search"></div>
+         <div id="user-btn" class="fas fa-user"></div>
+         <div id="toggle-btn" class="fas fa-sun"></div>
+      </div>
+
+      <div class="profile">
+         <img src="images/pic-1.jpg" class="image" alt="" />
+         <h3 class="name">Guest</h3>
+         <p class="role">visitor</p>
+         <a href="QuizList.aspx" class="btn">start quiz</a>
+
+         <div class="flex-btn">
+            <a href="Login.aspx" class="option-btn">login</a>
+            <a href="Register.aspx" class="option-btn">register</a>
+         </div>
+      </div>
+
+   </section>
+</header>
+
+<div class="side-bar">
+
+   <div id="close-btn">
+      <i class="fas fa-times"></i>
+   </div>
+
+   <div class="profile">
+      <img src="images/pic-1.jpg" class="image" alt="" />
+      <h3 class="name">Guest</h3>
+      <p class="role">visitor</p>
+      <a href="Profile.aspx" class="btn">view profile</a>
+   </div>
+
+   <nav class="navbar">
+      <a href="Home.aspx"><i class="fas fa-home"></i><span>home</span></a>
+      <a href="QuizList.aspx"><i class="fas fa-square-root-variable"></i><span>quizzes</span></a>
+      <a href="AdminLogin.aspx"><i class="fas fa-user-shield"></i><span>admin</span></a>
+      <a href="About.aspx"><i class="fas fa-question"></i><span>about</span></a>
+      <a href="Contact.aspx"><i class="fas fa-headset"></i><span>contact us</span></a>
+   </nav>
+
+</div>
+
+<section class="form-container">
+
+   <div class="form-box">
+      <h3>student login</h3>
+      <p class="form-intro">Sign in to continue your MathMaster quiz practice.</p>
+
+      <p>your email <span>*</span></p>
+      <asp:TextBox ID="txtEmail" runat="server" CssClass="box" placeholder="enter your email" TextMode="Email" MaxLength="50"></asp:TextBox>
+
+      <p>your password <span>*</span></p>
+      <asp:TextBox ID="txtPassword" runat="server" CssClass="box" placeholder="enter your password" TextMode="Password" MaxLength="20"></asp:TextBox>
+
+      <asp:Button ID="btnLogin" runat="server" Text="login now" CssClass="btn" OnClick="btnLogin_Click" />
+
+      <br /><br />
+      <asp:Label ID="lblMessage" runat="server" ForeColor="Red"></asp:Label>
+   </div>
+
+</section>
+
+<footer class="footer">
+   &copy; copyright @ 2026 by <span>MathMaster</span> | all rights reserved!
+</footer>
+
+</form>
+
+<script src="script.js"></script>
+
 </body>
 </html>
