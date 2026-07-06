@@ -1,54 +1,39 @@
-using System;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
 
-namespace MathMaster_WAPP
+namespace Assignment
 {
     public partial class Login : System.Web.UI.Page
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+
+        }
+
+        protected void btnSearch_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Search.aspx?keyword=" + txtSearch.Text);
         }
 
         protected void btnLogin_Click(object sender, EventArgs e)
         {
-            int userId;
-            if (int.TryParse(txtUserId.Text.Trim(), out userId))
+            string email = txtEmail.Text;
+            string password = txtPassword.Text;
+
+            if (email == "student@gmail.com" && password == "12345")
             {
-                Session["UserID"] = userId;
-                RedirectToReturnUrl();
+                Session["email"] = email;
+                Session["role"] = "Student";
+
+                Response.Redirect("Home.aspx");
             }
             else
             {
-                lblMessage.Text = "Please enter a numeric UserID.";
-            }
-        }
-
-        protected void btnTestUser_Click(object sender, EventArgs e)
-        {
-            Session["UserID"] = 1; // test user
-            RedirectToReturnUrl();
-        }
-
-        private void RedirectToReturnUrl()
-        {
-            string returnUrl = Request.QueryString["returnUrl"];
-            string quizId = Request.QueryString["quizId"];
-
-            if (!string.IsNullOrEmpty(quizId))
-            {
-                int qid;
-                if (int.TryParse(quizId, out qid))
-                {
-                    Session["QuizID"] = qid;
-                }
-            }
-
-            if (!string.IsNullOrEmpty(returnUrl))
-            {
-                Response.Redirect(returnUrl);
-            }
-            else
-            {
-                Response.Redirect("QuizList.aspx");
+                lblMessage.Text = "Invalid email or password!";
             }
         }
     }
